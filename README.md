@@ -1,0 +1,1 @@
+# rust_lib_in_c_app_example

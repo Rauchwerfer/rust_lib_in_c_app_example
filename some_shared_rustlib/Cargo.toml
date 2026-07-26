@@ -1,0 +1,12 @@
+[package]
+name = "some_shared_rustlib"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+panic = "abort"
+
+[dependencies]
